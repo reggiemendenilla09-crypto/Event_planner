@@ -1,2 +1,1 @@
-# Event_planner
-
+# coding-project-template

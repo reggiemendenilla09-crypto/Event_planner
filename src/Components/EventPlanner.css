@@ -1,0 +1,246 @@
+/* src/components/EventPlanner.css */
+
+/* Base */
+.event-planner-container {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  background-color: #fff;
+  text-align: center;
+}
+
+/* HEADER */
+.ep-header {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffd6e0,
+    #ffd6e0 20px,
+    #ffe6f0 20px,
+    #ffe6f0 40px
+  );
+  padding: 50px 20px;
+}
+
+.ep-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.ep-header p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 15px;
+  color: #444;
+}
+
+.get-started-button {
+  background-color: #ff5ba6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.get-started-button:hover {
+  background-color: #ff3385;
+}
+
+/* EVENT CATEGORIES */
+.events_categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffd6e0,
+    #ffd6e0 20px,
+    #ffe6f0 20px,
+    #ffe6f0 40px
+  );
+  padding: 40px 20px;
+}
+
+.event-box {
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  width: 260px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.event-box h2 {
+  background-color: #ff5ba6;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  padding: 10px 0;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.event-box ul {
+  list-style: none;
+  padding: 10px 15px;
+  margin: 0;
+  text-align: left;
+}
+
+.event-box li {
+  margin: 6px 0;
+  color: #444;
+}
+
+/* FEATURES */
+.features {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffe6f0,
+    #ffe6f0 20px,
+    #ffd6e0 20px,
+    #ffd6e0 40px
+  );
+  padding: 40px 20px;
+}
+
+.features h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.features ul {
+  list-style: none;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.features li {
+  background: white;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffd6e0,
+    #ffd6e0 20px,
+    #ffe6f0 20px,
+    #ffe6f0 40px
+  );
+  padding: 40px 20px;
+}
+
+.testimonials h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.testimonials-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.testimonial {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial p {
+  font-style: italic;
+  color: #444;
+}
+
+.testimonial h3 {
+  margin-top: 10px;
+  color: #ff5ba6;
+  font-weight: bold;
+}
+
+/* CONTACT */
+.contact {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffe6f0,
+    #ffe6f0 20px,
+    #ffd6e0 20px,
+    #ffd6e0 40px
+  );
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #ff5ba6;
+  box-shadow: 0 0 5px #ff5ba6;
+}
+
+.contact-form button {
+  background-color: #ff5ba6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #ff3385;
+}
+
+/* FOOTER */
+.ep-footer {
+  background-color: #ff5ba6;
+  color: white;
+  padding: 10px 0;
+  font-size: 14px;
+  margin-top: 20px;
+  border-top: 3px solid #ff3385;
+}
